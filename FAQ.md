@@ -1,6 +1,7 @@
 ### Which platforms are supported?
 
 VR support for iOS Cardboard, Android Cardboard, Daydream and Gear VR.
+
 AR support for iOS ARKit and Android ARCore.
 
 ### Which Android devices are supported?
